@@ -1,16 +1,6 @@
 [README.md](https://github.com/user-attachments/files/36429583/README.md)
 # SDAIA-Project-Khalid-Aljemy-# AI-Powered Internal Audit Assistant
 
-> **SDAIA Academy Capstone Project**  
-> Redesigning a recurring internal audit task with generative AI and measuring the results.
-
-**Project status:** Prototype / measurement in progress  
-**Project path:** Custom AI assistant  
-**AI application:** `[Enter the approved AI application used for the project]`  
-**Project owner:** `[Your name]`  
-**Course:** SDAIA Academy – AI Productivity Capstone  
-**Last updated:** `[YYYY-MM-DD]`
-
 ---
 
 ## 1. Project Overview
