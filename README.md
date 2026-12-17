@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36429583/README.md)
 # SDAIA-Project-Khalid-Aljemy-# AI-Powered Internal Audit Assistant
 
-This project is done with SDAIA Academy https://sdaiaacademy.github.io/use-flu-202/index.html
+This project is done with SDAIA Academy https://github.com/SDAIAAcademy
 
 ---
 
