@@ -1,0 +1,106 @@
+# **Draft Internal Audit Finding – Vulnerability Management**
+
+Draft – Subject to Auditor Validation
+
+## **1. Finding Title**
+
+**Inadequate Vulnerability Scanning Coverage of In-Scope Endpoints**
+
+## **2. Observation / Condition**
+
+Based on the endpoint inventory summary and vulnerability scanning report, the audit identified that vulnerability scanning coverage was limited to 20 out of 100 in-scope endpoints.
+
+The results are summarised below:
+
+| Description         | Number | Coverage |
+| ------------------- | ------ | -------- |
+| Total endpoints     | 100    | 100%     |
+| Scanned endpoints   | 20     | 20%      |
+| Unscanned endpoints | 80     | 80%      |
+
+Additionally, no documented explanation or justification was provided for the 80 endpoints that were not scanned.
+
+Accordingly, the audit could not establish whether the unscanned endpoints were subject to alternative vulnerability assessment arrangements or formally excluded from the scanning scope.
+
+## **3. Risk Statement**
+
+Incomplete vulnerability scanning coverage may result in security vulnerabilities remaining unidentified and unaddressed across unscanned endpoints, potentially increasing the organisation's exposure to cyber threats.
+
+## **4. Potential Business Impact**
+
+- Increased exposure to cyberattacks due to unidentified vulnerabilities across unscanned endpoints.
+- Potential compromise of endpoint confidentiality, integrity, and availability.
+- Reduced assurance over the organisation's overall endpoint security posture.
+
+## **5. Root Cause**
+
+**Not established.**
+
+The available evidence does not establish why 80 endpoints were excluded from vulnerability scanning. Further investigation and management clarification are required to determine the underlying cause.
+
+## **6. Recommendation**
+
+Management should:
+
+1. Review the endpoint inventory against the vulnerability scanning scope to identify and address coverage gaps.
+2. Ensure all in-scope endpoints are included in the vulnerability scanning process.
+3. Establish documented justifications and appropriate approvals for any endpoints excluded from scanning, where applicable.
+4. Implement periodic reconciliation between the endpoint inventory and vulnerability scanning results to monitor scanning coverage and identify unscanned assets.
+
+## **7. Evidence Gaps**
+
+The following additional information should be obtained to strengthen the finding:
+
+| Required Evidence               | Purpose                                                                    |
+| ------------------------------- | -------------------------------------------------------------------------- |
+| Detailed endpoint inventory     | Validate the completeness and accuracy of the population of 100 endpoints. |
+| Detailed scanning results       | Confirm the identities and scanning status of the 20 scanned endpoints.    |
+| Asset-to-scan reconciliation    | Validate the 80 unscanned endpoints and identify coverage gaps.            |
+| Documented exclusions, if any   | Establish whether exclusions were justified and approved.                  |
+| Vulnerability scanning schedule | Understand the intended scanning frequency and coverage expectations.      |
+| Management explanation          | Establish the reasons for the unscanned endpoints.                         |
+
+## **8. Auditor Validation Checklist**
+
+- Validate the completeness and accuracy of the 100-endpoint population.
+- Confirm that the 20 scanned endpoints are included in the approved asset inventory.
+- Verify that the remaining 80 endpoints were not scanned during the audit testing period.
+- Determine whether any endpoints were excluded from scanning and obtain supporting justification.
+- Verify whether alternative vulnerability assessment arrangements exist.
+- Review the vulnerability scanning scope and frequency requirements.
+- Determine whether scanning coverage is monitored and reported to management.
+- Obtain management's explanation and proposed corrective actions.
+- Validate whether the identified coverage gap is isolated or recurring.
+
+## **9. Key Audit Metrics**
+
+SCANNING COVERAGE
+
+# **20%**
+
+20 of 100 endpoints
+
+UNCOVERED ENDPOINTS
+
+# **80%**
+
+80 of 100 endpoints
+
+**Endpoint scanning coverage**\
+**20 / 100**
+
+Scanned: 20%
+
+Not scanned: 80%
+
+## **10. Important Auditor Consideration**
+
+The 20% scanning coverage is a confirmed testing result based on the information provided. However, before finalising the finding, the auditor should validate:
+
+- Whether all 100 endpoints are genuinely within the required scanning scope.
+- Whether the 80 unscanned endpoints represent a control deviation or an approved exclusion.
+- Whether the scanning report and inventory cover the same reporting period.
+
+**Conclusion:** The evidence indicates a significant endpoint scanning coverage gap. However, the final finding should remain subject to validation of the asset population, applicable scanning requirements, and management explanations.
+
+*This is an AI-generated draft, not an approved audit finding. The responsible auditor must validate the evidence, conclusions, and recommendations. Ensure the AI platform is approved for the information being processed; use sanitised information only.*
