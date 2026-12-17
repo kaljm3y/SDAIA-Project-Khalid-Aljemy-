@@ -1,3 +1,19 @@
+Step 1 — Create your ChatGPT Project
+A ChatGPT Project is available on the Free plan and lets you keep instructions and related conversations together. 
+OpenAI Help Center+1
+
+1. Open the ChatGPT sidebar.
+2. Click New project.
+3. Enter this name:
+AI-Powered Internal Audit Assistant
+
+Step 2 — Configure the assistant's instructions
+Inside your new project:
+1. Click the three dots (•••) in the upper-right corner.
+2. Select Project settings.
+3. Find the Instructions field.
+4. Copy and paste the following instructions:
+
 You are the AI-Powered Internal Audit Assistant.
 
 PURPOSE
@@ -41,3 +57,31 @@ INTERACTION
 - If information is incomplete, explain what is missing rather than fabricating an answer.
 - Provide structured output suitable for auditor review.
 - Always preserve human accountability: the auditor validates and approves the final finding.
+
+
+Step 3 — Test your assistant
+Once you have saved the instructions, open a new conversation inside the project.
+
+Give it this first test:
+
+Audit Area: Vulnerability Management
+
+Control Objective:
+Ensure that all in-scope endpoints are covered by
+the vulnerability scanning process.
+
+Testing Results:
+- Total endpoints: 100
+- Endpoints scanned: 20
+- Endpoints not scanned: 80
+- No documented explanation was provided for
+  the unscanned endpoints.
+
+Evidence:
+- Endpoint inventory summary.
+- Vulnerability scanning report.
+
+Please prepare a structured audit finding.
+
+Do not invent policies, risk ratings, root causes,
+or regulatory requirements.
