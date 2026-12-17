@@ -1,3 +1,34 @@
+The prompt has been asked the following:
+Audit Area: Vulnerability Management
+
+Control Objective:
+Ensure that all in-scope endpoints are covered by
+the vulnerability scanning process.
+
+Testing Results:
+- Total endpoints: 100
+- Endpoints scanned: 20
+- Endpoints not scanned: 80
+- No documented explanation was provided for
+  the unscanned endpoints.
+
+Evidence:
+- Endpoint inventory summary.
+- Vulnerability scanning report.
+
+Please prepare a structured audit finding.
+
+Do not invent policies, risk ratings, root causes,
+or regulatory requirements.
+
+
+
+
+Prompt response:
+
+
+
+
 # **Draft Internal Audit Finding – Vulnerability Management**
 
 Draft – Subject to Auditor Validation
